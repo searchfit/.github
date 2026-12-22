@@ -28,8 +28,6 @@ SearchFIT shows where you stand, then helps you publish the content that gets yo
 | **[Social Listening](https://searchfit.ai/social-listening)** | Find the conversations worth joining |
 | **[Analytics](https://searchfit.ai/analytics)** | Google Search Console and Google Analytics next to your AI visibility |
 
-**Publishes to** WordPress, Webflow, Shopify, Wix, BigCommerce, Ghost, Notion, Google Docs and [more](https://searchfit.ai/integrations).
-
 ## Plugins and apps
 
 | | | |
@@ -39,6 +37,32 @@ SearchFIT shows where you stand, then helps you publish the content that gets yo
 | <img src="icons/claude.svg" alt="" height="20" align="top">&nbsp;&nbsp;**Claude** | SEO audits, content plans, schema markup and AI visibility inside Claude | [Get the plugin](https://claude.com/plugins/searchfit-seo) · [Guide](https://searchfit.ai/docs/claude-plugin) |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="icons/chatgpt-dark.svg"><img src="icons/chatgpt-light.svg" alt="" height="20" align="top"></picture>&nbsp;&nbsp;**ChatGPT** | Ask about your visibility, competitors and content in ChatGPT | [Get the plugin](https://chatgpt.com/plugins/plugin_asdk_app_6a77e3320e108191b0955377b387accf?q=searchfit) · [Guide](https://searchfit.ai/docs/chatgpt-plugin) |
 | <img src="icons/slack.svg" alt="" height="20" align="top">&nbsp;&nbsp;**Slack** | Ask SearchFIT questions where your team works | [Get the app](https://searchfit.ai/slack) |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="icons/notion-dark.svg"><img src="icons/notion-light.svg" alt="" height="20" align="top"></picture>&nbsp;&nbsp;**Notion** | Bring your AI visibility data into Notion, and publish articles to your pages | [Get the connection](https://www.notion.com/integrations/searchfit) |
+
+### Also connects with
+
+<table>
+  <tr>
+    <td><img src="icons/webflow.svg" alt="" height="20" align="top">&nbsp;&nbsp;<a href="https://searchfit.ai/integrations/webflow">Webflow</a></td>
+    <td><img src="icons/wix.svg" alt="" height="20" align="top">&nbsp;&nbsp;<a href="https://searchfit.ai/integrations/wix">Wix</a></td>
+    <td><img src="icons/bigcommerce.svg" alt="" height="20" align="top">&nbsp;&nbsp;<a href="https://searchfit.ai/integrations/bigcommerce">BigCommerce</a></td>
+    <td><img src="icons/ghost.svg" alt="" height="20" align="top">&nbsp;&nbsp;<a href="https://searchfit.ai/integrations/ghost">Ghost</a></td>
+  </tr>
+  <tr>
+    <td><img src="icons/squarespace.svg" alt="" height="20" align="top">&nbsp;&nbsp;<a href="https://searchfit.ai/integrations/squarespace">Squarespace</a></td>
+    <td><img src="icons/google.svg" alt="" height="20" align="top">&nbsp;&nbsp;<a href="https://searchfit.ai/integrations/google">Google</a></td>
+    <td><img src="icons/bing.svg" alt="" height="20" align="top">&nbsp;&nbsp;<a href="https://searchfit.ai/integrations/bing">Bing</a></td>
+    <td><img src="icons/dropbox.svg" alt="" height="20" align="top">&nbsp;&nbsp;<a href="https://searchfit.ai/integrations/dropbox">Dropbox</a></td>
+  </tr>
+  <tr>
+    <td><img src="icons/box.svg" alt="" height="20" align="top">&nbsp;&nbsp;<a href="https://searchfit.ai/integrations/box">Box</a></td>
+    <td><img src="icons/zapier.svg" alt="" height="20" align="top">&nbsp;&nbsp;<a href="https://searchfit.ai/integrations/zapier">Zapier</a></td>
+    <td><img src="icons/make.svg" alt="" height="20" align="top">&nbsp;&nbsp;<a href="https://searchfit.ai/integrations/make">Make</a></td>
+    <td><img src="icons/n8n.svg" alt="" height="20" align="top">&nbsp;&nbsp;<a href="https://searchfit.ai/integrations/n8n">n8n</a></td>
+  </tr>
+</table>
+
+[See every integration](https://searchfit.ai/integrations)
 
 ## For developers
 
