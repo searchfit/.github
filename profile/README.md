@@ -34,21 +34,21 @@ SearchFIT shows where you stand, then helps you publish the content that gets yo
 
 | | | |
 | --- | --- | --- |
-| **WordPress** | Publish SearchFIT articles straight to your WordPress site | [Get the plugin](https://wordpress.org/plugins/searchfit/) |
-| **Shopify** | Get your store seen in AI search and publish to its blog | [Get the app](https://apps.shopify.com/searchfit) |
-| **Claude** | SEO audits, content plans, schema markup and AI visibility inside Claude | [Get the plugin](https://claude.com/plugins/searchfit-seo) · [Guide](https://searchfit.ai/docs/claude-plugin) |
-| **ChatGPT** | Ask about your visibility, competitors and content in ChatGPT | [Get the plugin](https://chatgpt.com/plugins/plugin_asdk_app_6a77e3320e108191b0955377b387accf?q=searchfit) · [Guide](https://searchfit.ai/docs/chatgpt-plugin) |
-| **Slack** | Ask SearchFIT questions where your team works | [Get the app](https://searchfit.ai/slack) |
+| <img src="icons/wordpress.svg" alt="" height="20" align="top">&nbsp;&nbsp;**WordPress** | Publish SearchFIT articles straight to your WordPress site | [Get the plugin](https://wordpress.org/plugins/searchfit/) |
+| <img src="icons/shopify.svg" alt="" height="20" align="top">&nbsp;&nbsp;**Shopify** | Get your store seen in AI search and publish to its blog | [Get the app](https://apps.shopify.com/searchfit) |
+| <img src="icons/claude.svg" alt="" height="20" align="top">&nbsp;&nbsp;**Claude** | SEO audits, content plans, schema markup and AI visibility inside Claude | [Get the plugin](https://claude.com/plugins/searchfit-seo) · [Guide](https://searchfit.ai/docs/claude-plugin) |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="icons/chatgpt-dark.svg"><img src="icons/chatgpt-light.svg" alt="" height="20" align="top"></picture>&nbsp;&nbsp;**ChatGPT** | Ask about your visibility, competitors and content in ChatGPT | [Get the plugin](https://chatgpt.com/plugins/plugin_asdk_app_6a77e3320e108191b0955377b387accf?q=searchfit) · [Guide](https://searchfit.ai/docs/chatgpt-plugin) |
+| <img src="icons/slack.svg" alt="" height="20" align="top">&nbsp;&nbsp;**Slack** | Ask SearchFIT questions where your team works | [Get the app](https://searchfit.ai/slack) |
 
 ## For developers
 
-**Claude Code.** Our Claude plugin is free and [open source](https://github.com/searchfit/searchfit-seo):
+<img src="icons/claude.svg" alt="" height="20" align="top">&nbsp;&nbsp;**Claude Code.** Our Claude plugin is free and [open source](https://github.com/searchfit/searchfit-seo):
 
 ```
 /plugin install searchfit-seo --marketplace searchfit/searchfit-seo
 ```
 
-**MCP.** Connect any MCP client to your SearchFIT data ([guide](https://searchfit.ai/docs/mcp)):
+<picture><source media="(prefers-color-scheme: dark)" srcset="icons/mcp-dark.svg"><img src="icons/mcp-light.svg" alt="" height="20" align="top"></picture>&nbsp;&nbsp;**MCP.** Connect any MCP client to your SearchFIT data ([guide](https://searchfit.ai/docs/mcp)):
 
 ```
 https://api.searchfit.ai/mcp
